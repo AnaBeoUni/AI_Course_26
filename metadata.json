@@ -1,0 +1,5 @@
+{
+  "name": "C++ Pathfinding Lab: Game Level Search",
+  "description": "An interactive visualization of A* search algorithm for game level pathfinding, featuring Manhattan distance heuristics and C++ implementation snippets.",
+  "requestFramePermissions": []
+}
